@@ -1,5 +1,6 @@
 const fs = require("fs-extra");
 const path = require("path");
+const { execFileSync } = require("child_process");
 const matter = require("gray-matter");
 const { marked } = require("marked");
 
@@ -10,7 +11,62 @@ const CONFIG = {
     assetsDir: path.join(__dirname, "../assets"),
     siteTitle: "ashmod.dev",
     domain: "https://www.ashmod.dev",
+    author: {
+        name: "Shehab Mahmoud",
+        alternateName: "ashmod",
+        image: "assets/images/pfp.png",
+        sameAs: [
+            "https://github.com/ashmod",
+            "https://www.linkedin.com/in/ShehabMahmoud",
+            "https://x.com/shehabtweets",
+        ],
+    },
+    defaultOgImage: "assets/images/banner.png",
 };
+
+function siteUrl(urlPath = "") {
+    const trimmed = String(urlPath).replace(/^\/+|\/+$/g, "");
+    return trimmed ? `${CONFIG.domain}/${trimmed}/` : `${CONFIG.domain}/`;
+}
+
+function assetUrl(assetPath) {
+    return `${CONFIG.domain}/${String(assetPath).replace(/^\/+/, "")}`;
+}
+
+function gitLastModified(filePath) {
+    try {
+        const date = execFileSync(
+            "git",
+            ["log", "-1", "--format=%cs", "--", filePath],
+            { encoding: "utf-8", stdio: ["ignore", "pipe", "ignore"] },
+        ).trim();
+        return date || null;
+    } catch {
+        return null;
+    }
+}
+
+function latestDate(...dates) {
+    const valid = dates.filter(Boolean).map(formatDate).sort();
+    return valid.length ? valid[valid.length - 1] : null;
+}
+
+function personJsonLd() {
+    const { name, alternateName, image, sameAs } = CONFIG.author;
+    return {
+        "@type": "Person",
+        "@id": `${siteUrl()}#person`,
+        name,
+        alternateName,
+        url: siteUrl(),
+        image: assetUrl(image),
+        sameAs,
+    };
+}
+
+function jsonLdScript(data) {
+    return `<script type="application/ld+json">${serializeJsonForHtml({ "@context": "https://schema.org", ...data })}</script>`;
+}
 
 function escapeXml(value) {
     return String(value ?? "")
@@ -253,7 +309,7 @@ function generateShelfHtml(now, latestPost, quotes = []) {
             ? { title: now.pokemon }
             : now.pokemon || {};
     const wrote = latestPost
-        ? { title: latestPost.title, url: `blog/${latestPost.slug}` }
+        ? { title: latestPost.title, url: `blog/${latestPost.slug}/` }
         : { title: "" };
     const closeButton =
         '<button type="button" class="shelf-caption-close" aria-label="Close shelf details">&times;</button>';
@@ -344,7 +400,7 @@ function generateBlogListHtml(posts) {
         html += `
         <div class="blog-row">
             <span class="blog-date">${formatDate(p.date)}</span>
-            <a href="/blog/${p.slug}" class="blog-title">${p.title}</a>
+            <a href="/blog/${p.slug}/" class="blog-title">${p.title}</a>
         </div>`;
     });
 
@@ -355,12 +411,12 @@ function generateBlogListHtml(posts) {
 function generateRssXml(posts) {
     const siteTitle = CONFIG.siteTitle;
     const feedUrl = `${CONFIG.domain}/rss.xml`;
-    const siteUrl = `${CONFIG.domain}/blog`;
+    const blogUrl = siteUrl("blog");
     const lastBuildDate = new Date().toUTCString();
 
     const items = posts
         .map((post) => {
-            const postUrl = `${CONFIG.domain}/blog/${post.slug}`;
+            const postUrl = siteUrl(`blog/${post.slug}`);
             const pubDate = post.date
                 ? new Date(post.date).toUTCString()
                 : lastBuildDate;
@@ -387,7 +443,7 @@ function generateRssXml(posts) {
     xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
         <title>${escapeXml(siteTitle)}</title>
-        <link>${escapeXml(siteUrl)}</link>
+        <link>${escapeXml(blogUrl)}</link>
         <description>${escapeXml("Blog posts from ashmod.dev")}</description>
         <language>en</language>
         <lastBuildDate>${escapeXml(lastBuildDate)}</lastBuildDate>
@@ -466,22 +522,39 @@ async function build() {
         // relative root for Blog Posts (they are in /blog/slug/, so root is ../..)
         const rootPath = "../..";
 
-        const ogImage = post.image
-            ? `${rootPath}/${post.image}`
-            : `${rootPath}/assets/images/banner.png`;
+        const canonicalUrl = siteUrl(`blog/${post.slug}`);
+        const ogImage = assetUrl(post.image || CONFIG.defaultOgImage);
+        const published = formatDate(post.date);
+        const modified = formatDate(post.updated || post.date);
+        const headExtra = [
+            `<meta property="article:published_time" content="${published}" />`,
+            `<meta property="article:modified_time" content="${modified}" />`,
+            jsonLdScript({
+                "@type": "BlogPosting",
+                headline: post.title,
+                description: post.description || "",
+                datePublished: published,
+                dateModified: modified,
+                url: canonicalUrl,
+                mainEntityOfPage: canonicalUrl,
+                image: ogImage,
+                author: personJsonLd(),
+                keywords: Array.isArray(post.tags) ? post.tags : undefined,
+            }),
+        ].join("\n        ");
         const rssFeedLink = `<link rel="alternate" type="application/rss+xml" title="${CONFIG.siteTitle} RSS" href="${rootPath}/rss.xml">`;
 
         let postNavHtml = '<nav class="post-nav">';
         postNavHtml += `<a href="../" class="post-nav-back"><i class="fas fa-arrow-left"></i> All Posts</a>`;
         postNavHtml += '<div class="post-nav-links">';
         if (nextPost) {
-            postNavHtml += `<a href="../${nextPost.slug}" class="post-nav-link post-nav-prev"><i class="fas fa-chevron-left"></i> ${nextPost.title}</a>`;
+            postNavHtml += `<a href="../${nextPost.slug}/" class="post-nav-link post-nav-prev"><i class="fas fa-chevron-left"></i> ${nextPost.title}</a>`;
         } else {
             postNavHtml +=
                 '<span class="post-nav-link post-nav-disabled"></span>';
         }
         if (prevPost) {
-            postNavHtml += `<a href="../${prevPost.slug}" class="post-nav-link post-nav-next">${prevPost.title} <i class="fas fa-chevron-right"></i></a>`;
+            postNavHtml += `<a href="../${prevPost.slug}/" class="post-nav-link post-nav-next">${prevPost.title} <i class="fas fa-chevron-right"></i></a>`;
         } else {
             postNavHtml +=
                 '<span class="post-nav-link post-nav-disabled"></span>';
@@ -536,9 +609,12 @@ async function build() {
         let finalHtml = template
             .replaceAll("{{TITLE}}", `${post.title} | ${CONFIG.siteTitle}`)
             .replaceAll("{{DESCRIPTION}}", post.description || "")
-            .replaceAll("{{CANONICAL}}", `${CONFIG.domain}/blog/${post.slug}`)
+            .replaceAll("{{CANONICAL}}", canonicalUrl)
+            .replaceAll("{{SITE_NAME}}", CONFIG.siteTitle)
             .replaceAll("{{OG_IMAGE}}", ogImage)
+            .replaceAll("{{OG_TYPE}}", "article")
             .replace("{{RSS_FEED_LINK}}", rssFeedLink)
+            .replace("{{HEAD_EXTRA}}", headExtra)
             .replaceAll("{{ROOT}}", rootPath)
             .replace(
                 "{{CONTENT}}",
@@ -583,6 +659,7 @@ async function build() {
     );
 
     const pageFiles = await fs.glob(path.join(CONFIG.contentDir, "pages/*.md"));
+    const sitemapEntries = [];
 
     for (const file of pageFiles) {
         const raw = await fs.readFile(file, "utf-8");
@@ -607,7 +684,22 @@ async function build() {
         }
 
         const outPath = isHome ? "index.html" : `${slug}/index.html`;
-        const canonicalPath = isHome ? "" : slug;
+        const canonicalUrl = siteUrl(isHome ? "" : slug);
+        const headExtra = isHome
+            ? jsonLdScript({
+                  "@graph": [
+                      {
+                          "@type": "WebSite",
+                          "@id": `${siteUrl()}#website`,
+                          url: siteUrl(),
+                          name: CONFIG.siteTitle,
+                          alternateName: CONFIG.author.alternateName,
+                          author: { "@id": `${siteUrl()}#person` },
+                      },
+                      personJsonLd(),
+                  ],
+              })
+            : "";
         const pageTitle = isHome
             ? CONFIG.siteTitle
             : `${data.title} | ${CONFIG.siteTitle}`;
@@ -615,9 +707,12 @@ async function build() {
         let finalHtml = template
             .replaceAll("{{TITLE}}", pageTitle)
             .replaceAll("{{DESCRIPTION}}", data.description || "")
-            .replaceAll("{{CANONICAL}}", `${CONFIG.domain}/${canonicalPath}`)
-            .replaceAll("{{OG_IMAGE}}", `${rootPath}/assets/images/banner.png`)
+            .replaceAll("{{CANONICAL}}", canonicalUrl)
+            .replaceAll("{{SITE_NAME}}", CONFIG.siteTitle)
+            .replaceAll("{{OG_IMAGE}}", assetUrl(CONFIG.defaultOgImage))
+            .replaceAll("{{OG_TYPE}}", "website")
             .replace("{{RSS_FEED_LINK}}", rssFeedLink)
+            .replace("{{HEAD_EXTRA}}", headExtra)
             .replaceAll("{{ROOT}}", rootPath)
             .replace(
                 "{{SHELF}}",
@@ -628,30 +723,42 @@ async function build() {
             .replace("{{CONTENT}}", htmlContent);
 
         await fs.outputFile(path.join(CONFIG.publicDir, outPath), finalHtml);
+
+        const extraSources = isHome
+            ? [gitLastModified(nowPath), posts[0]?.date]
+            : layout === "blog-index"
+              ? [posts[0]?.date]
+              : layout === "work-index"
+                ? [gitLastModified(path.join(CONFIG.contentDir, "projects"))]
+                : [];
+        sitemapEntries.push({
+            loc: canonicalUrl,
+            lastmod: latestDate(gitLastModified(file), ...extraSources),
+            isHome,
+        });
     }
     console.log(`√ Generated ${pageFiles.length} pages.`);
 
-    const urls = [
-        ...pageFiles.map((f) => {
-            const s = path.basename(f, ".md");
-            return s === "home" ? "" : s;
-        }),
-        "rss.xml",
-        ...posts.map((p) => `blog/${p.slug}`),
-    ];
+    sitemapEntries.sort((a, b) => b.isHome - a.isHome);
+    for (const post of posts) {
+        sitemapEntries.push({
+            loc: siteUrl(`blog/${post.slug}`),
+            lastmod: formatDate(post.updated || post.date),
+        });
+    }
 
     const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    ${urls
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemapEntries
         .map(
-            (url) => `
+            ({ loc, lastmod }) => `
     <url>
-        <loc>${CONFIG.domain}/${url}</loc>
-        <lastmod>${new Date().toISOString().split("T")[0]}</lastmod>
+        <loc>${escapeXml(loc)}</loc>${lastmod ? `
+        <lastmod>${lastmod}</lastmod>` : ""}
     </url>`,
         )
         .join("")}
-</urlset>`;
+</urlset>
+`;
 
     await fs.outputFile(path.join(CONFIG.publicDir, "sitemap.xml"), sitemap);
     console.log("√ Generated sitemap.xml");

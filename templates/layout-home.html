@@ -7,22 +7,17 @@
         <meta name="description" content="{{DESCRIPTION}}" />
         <link rel="canonical" href="{{CANONICAL}}" />
 
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content="{{OG_TYPE}}" />
+        <meta property="og:site_name" content="{{SITE_NAME}}" />
         <meta property="og:title" content="{{TITLE}}" />
         <meta property="og:description" content="{{DESCRIPTION}}" />
         <meta property="og:url" content="{{CANONICAL}}" />
-        <meta
-            property="og:image"
-            content="https://www.ashmod.dev/assets/images/banner.png"
-        />
+        <meta property="og:image" content="{{OG_IMAGE}}" />
 
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="{{TITLE}}" />
         <meta name="twitter:description" content="{{DESCRIPTION}}" />
-        <meta
-            name="twitter:image"
-            content="https://www.ashmod.dev/assets/images/banner.png"
-        />
+        <meta name="twitter:image" content="{{OG_IMAGE}}" />
 
         <link rel="stylesheet" href="{{ROOT}}/assets/css/style.css" />
         <link
@@ -45,6 +40,8 @@
             href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap"
             rel="stylesheet"
         />
+        {{HEAD_EXTRA}}
+
         <script src="{{ROOT}}/assets/js/themes.js"></script>
         <script>
             (function () {
@@ -156,10 +153,10 @@
             {{SHELF}}
 
             <nav class="home-nav">
-                <a href="{{ROOT}}/work" class="home-nav-btn">WORK</a>
-                <a href="{{ROOT}}/blog" class="home-nav-btn">BLOG</a>
-                <a href="{{ROOT}}/about" class="home-nav-btn">ABOUT</a>
-                <a href="{{ROOT}}/contact" class="home-nav-btn">CONTACT</a>
+                <a href="{{ROOT}}/work/" class="home-nav-btn">WORK</a>
+                <a href="{{ROOT}}/blog/" class="home-nav-btn">BLOG</a>
+                <a href="{{ROOT}}/about/" class="home-nav-btn">ABOUT</a>
+                <a href="{{ROOT}}/contact/" class="home-nav-btn">CONTACT</a>
             </nav>
 
             <footer class="home-footer">

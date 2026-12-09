@@ -1,0 +1,10 @@
+exclude:
+  - "content/*.md"
+  - "content/*.json"
+  - templates
+  - scripts
+  - node_modules
+  - README.md
+  - LICENSE
+  - package.json
+  - package-lock.json

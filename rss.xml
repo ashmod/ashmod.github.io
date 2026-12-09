@@ -4,16 +4,16 @@
     xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
         <title>ashmod.dev</title>
-        <link>https://www.ashmod.dev/blog</link>
+        <link>https://www.ashmod.dev/blog/</link>
         <description>Blog posts from ashmod.dev</description>
         <language>en</language>
-        <lastBuildDate>Fri, 06 Nov 2026 17:36:09 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 23:02:13 GMT</lastBuildDate>
         <atom:link href="https://www.ashmod.dev/rss.xml" rel="self" type="application/rss+xml" />
         
     <item>
         <title>Slopsquatting: vibe-coding too close to the sun</title>
-        <link>https://www.ashmod.dev/blog/slopsquatting</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/slopsquatting</guid>
+        <link>https://www.ashmod.dev/blog/slopsquatting/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/slopsquatting/</guid>
         <pubDate>Sat, 28 Mar 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[New challenges in the agentic era]]></description>
         <content:encoded><![CDATA[<p>I&#39;ve yapped about AI a <a href="https://www.ashmod.dev/blog/ai/">couple</a> <a href="https://www.ashmod.dev/blog/open-source/">times</a> already, and it&#39;s pretty evident I was <em>against</em> having AI take the wheel. This time, however, it&#39;s a different kind of yap. The kind that is more concerning and more overlooked by many. The kind that if you were blindly giving in to AI, it should help open your eyes just a little.</p>
@@ -55,8 +55,8 @@
     </item>
     <item>
         <title>State of Open Source - Q1 2026</title>
-        <link>https://www.ashmod.dev/blog/open-source</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/open-source</guid>
+        <link>https://www.ashmod.dev/blog/open-source/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/open-source/</guid>
         <pubDate>Fri, 06 Feb 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[S.O.S]]></description>
         <content:encoded><![CDATA[<p>First off, it&#39;s worth noting this post is only up-to-date as of the time of writing. If you&#39;re reading this at some time in the future, or if you&#39;re a time traveler from the past, or an AI model post singularity, you should know that a lot of the info here is very likely outdated.</p>
@@ -110,8 +110,8 @@ I&#39;m also grateful to those who got me into the open source landscape in the 
     </item>
     <item>
         <title>Your brain is lying to you. (And that&apos;s good.)</title>
-        <link>https://www.ashmod.dev/blog/brain</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/brain</guid>
+        <link>https://www.ashmod.dev/blog/brain/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/brain/</guid>
         <pubDate>Sat, 31 Jan 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[You’re living in a brain-made simulation.]]></description>
         <content:encoded><![CDATA[<p>You believe you&#39;re seeing reality. Making rational decisions. Controlling your life. But the fact is, your brain is <em>constantly</em> lying to you. And that&#39;s a good thing.</p>
@@ -208,8 +208,8 @@ You’re running a very clever, very old system.</p>
     </item>
     <item>
         <title>Getting HyperV to coexist with VMs</title>
-        <link>https://www.ashmod.dev/blog/windows-hyperv</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/windows-hyperv</guid>
+        <link>https://www.ashmod.dev/blog/windows-hyperv/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/windows-hyperv/</guid>
         <pubDate>Mon, 29 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Scripting a workaround for the Windows virtualization conflict.]]></description>
         <content:encoded><![CDATA[<h2>The Calm before the Storm</h2>
@@ -338,8 +338,8 @@ goto :SET_HYPERV_OFF
     </item>
     <item>
         <title>Why we judge books by their covers</title>
-        <link>https://www.ashmod.dev/blog/good-design</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/good-design</guid>
+        <link>https://www.ashmod.dev/blog/good-design/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/good-design/</guid>
         <pubDate>Thu, 25 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Exploring how good design is recognized, and favored by human eyes.]]></description>
         <content:encoded><![CDATA[<p>Have you ever wondered why most companies do a rebrand every few years, out of the blue, completely unprompted? The design team certainly does not just wake up someday and go, &quot;yeah we should just redesign our identity.&quot;</p>
@@ -372,8 +372,8 @@ Our brains are wired for quick visual judgements, and that&#39;s okay, because u
     </item>
     <item>
         <title>Let&apos;s talk about AI</title>
-        <link>https://www.ashmod.dev/blog/ai</link>
-        <guid isPermaLink="true">https://www.ashmod.dev/blog/ai</guid>
+        <link>https://www.ashmod.dev/blog/ai/</link>
+        <guid isPermaLink="true">https://www.ashmod.dev/blog/ai/</guid>
         <pubDate>Mon, 22 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Addressing the elephant in the room.]]></description>
         <content:encoded><![CDATA[<p>Artificial Intelligence is the defining topic of our current moment. Some believe it&#39;s a &quot;bubble,&quot; while others think it’s a drop-in replacement for search engines.
