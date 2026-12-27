@@ -1236,6 +1236,90 @@ a.caption-value:hover {
     margin: 0 auto;
 }
 
+.post-content .image-collage {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 0.5rem;
+}
+
+.post-content .image-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+.post-content .image-pair img {
+    width: 100%;
+    aspect-ratio: 1.9;
+    object-fit: cover;
+}
+
+.post-content .image-collage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.post-content .image-collage img:first-child {
+    grid-row: span 2;
+}
+
+@media (max-width: 600px) {
+    .post-content .image-collage,
+    .post-content .image-pair {
+        grid-template-columns: 1fr;
+    }
+
+    .post-content .image-collage img:first-child {
+        grid-row: auto;
+    }
+}
+
+.themed-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    font-family: var(--font-stack);
+    font-size: 16px;
+}
+
+.themed-chart .chart-grid {
+    stroke: color-mix(in srgb, var(--text-color) 18%, var(--bg-color));
+}
+
+.themed-chart .chart-axis {
+    stroke: var(--text-color);
+}
+
+.themed-chart .chart-marker {
+    stroke: color-mix(in srgb, var(--text-color) 60%, var(--bg-color));
+}
+
+.themed-chart .chart-muted {
+    fill: color-mix(in srgb, var(--text-color) 75%, var(--bg-color));
+}
+
+.themed-chart .chart-label {
+    fill: var(--text-color);
+    font-weight: 700;
+}
+
+/* Some themes have an accent too close to their background to read as a thin line. */
+.themed-chart .chart-line {
+    stroke: color-mix(in srgb, var(--accent-color) 75%, var(--text-color));
+    stroke-linejoin: round;
+}
+
+.themed-chart .chart-dot {
+    fill: color-mix(in srgb, var(--accent-color) 75%, var(--text-color));
+}
+
+@media (max-width: 600px) {
+    .themed-chart {
+        font-size: 21px;
+    }
+}
+
 .post-content .image-with-caption figcaption {
     font-size: 0.9rem;
     font-style: italic;
