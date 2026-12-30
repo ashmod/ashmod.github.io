@@ -408,11 +408,33 @@ function generateBlogListHtml(posts) {
     return html;
 }
 
+/**
+ * Feed readers drop the site's stylesheet, often strip inline SVG, and may not
+ * resolve relative URLs.
+ */
+function generateFeedHtml(post) {
+    const html = marked
+        .parse(post.content || "")
+        .replace(
+            /<(svg|div)\b(?=[^>]*\sdata-feed-image="([^"]+)")(?=[^>]*\saria-label="([^"]+)")[\s\S]*?<\/\1>/g,
+            '<img src="$2" alt="$3">',
+        )
+        .replace(/(\s(?:src|href)=")\/(?!\/)/g, `$1${CONFIG.domain}/`);
+
+    if (/<svg\b|class="themed-svg"/.test(html)) {
+        throw new Error(
+            `SVG without data-feed-image and aria-label in: ${post.slug}`,
+        );
+    }
+
+    return html;
+}
+
 function generateRssXml(posts) {
     const siteTitle = CONFIG.siteTitle;
     const feedUrl = `${CONFIG.domain}/rss.xml`;
     const blogUrl = siteUrl("blog");
-    const lastBuildDate = new Date().toUTCString();
+    const lastBuildDate = new Date(posts[0].date).toUTCString();
 
     const items = posts
         .map((post) => {
@@ -421,7 +443,7 @@ function generateRssXml(posts) {
                 ? new Date(post.date).toUTCString()
                 : lastBuildDate;
             const description = wrapCdata(post.description || "");
-            const contentHtml = wrapCdata(marked.parse(post.content || ""));
+            const contentHtml = wrapCdata(generateFeedHtml(post));
             const categories = Array.isArray(post.tags) ? post.tags : [];
 
             return `
@@ -542,7 +564,6 @@ async function build() {
                 keywords: Array.isArray(post.tags) ? post.tags : undefined,
             }),
         ].join("\n        ");
-        const rssFeedLink = `<link rel="alternate" type="application/rss+xml" title="${CONFIG.siteTitle} RSS" href="${rootPath}/rss.xml">`;
 
         let postNavHtml = '<nav class="post-nav">';
         postNavHtml += `<a href="../" class="post-nav-back"><i class="fas fa-arrow-left"></i> All Posts</a>`;
@@ -613,7 +634,6 @@ async function build() {
             .replaceAll("{{SITE_NAME}}", CONFIG.siteTitle)
             .replaceAll("{{OG_IMAGE}}", ogImage)
             .replaceAll("{{OG_TYPE}}", "article")
-            .replace("{{RSS_FEED_LINK}}", rssFeedLink)
             .replace("{{HEAD_EXTRA}}", headExtra)
             .replaceAll("{{ROOT}}", rootPath)
             .replace(
@@ -672,10 +692,6 @@ async function build() {
 
         const isHome = slug === "home";
         const rootPath = isHome ? "." : "..";
-        const rssFeedLink =
-            layout === "blog-index"
-                ? `<link rel="alternate" type="application/rss+xml" title="${CONFIG.siteTitle} RSS" href="${rootPath}/rss.xml">`
-                : "";
 
         if (layout === "work-index") {
             htmlContent += generateWorkListHtml(projects, rootPath);
@@ -711,7 +727,6 @@ async function build() {
             .replaceAll("{{SITE_NAME}}", CONFIG.siteTitle)
             .replaceAll("{{OG_IMAGE}}", assetUrl(CONFIG.defaultOgImage))
             .replaceAll("{{OG_TYPE}}", "website")
-            .replace("{{RSS_FEED_LINK}}", rssFeedLink)
             .replace("{{HEAD_EXTRA}}", headExtra)
             .replaceAll("{{ROOT}}", rootPath)
             .replace(

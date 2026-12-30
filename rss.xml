@@ -7,7 +7,7 @@
         <link>https://www.ashmod.dev/blog/</link>
         <description>Blog posts from ashmod.dev</description>
         <language>en</language>
-        <lastBuildDate>Sun, 27 Dec 2026 13:47:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
         <atom:link href="https://www.ashmod.dev/rss.xml" rel="self" type="application/rss+xml" />
         
     <item>
@@ -20,9 +20,9 @@
 <p>A glimpse of the past, and how good we had it back then:</p>
 <figure class="image-with-caption">
   <div class="image-collage">
-    <img src="/content/blog/same-website/geocities.png" alt="Kylie's Home-Dog Page on GeoCities, with a cutout of a Jack Russell Terrier over a bone-patterned background">
-    <img src="/content/blog/same-website/nick.jpg" alt="Old Nick.com homepage with SpongeBob and Patrick around a game promo">
-    <img src="/content/blog/same-website/fb-blurred.webp" alt="Old Facebook news feed with names and faces blurred">
+    <img src="https://www.ashmod.dev/content/blog/same-website/geocities.png" alt="Kylie's Home-Dog Page on GeoCities, with a cutout of a Jack Russell Terrier over a bone-patterned background">
+    <img src="https://www.ashmod.dev/content/blog/same-website/nick.jpg" alt="Old Nick.com homepage with SpongeBob and Patrick around a game promo">
+    <img src="https://www.ashmod.dev/content/blog/same-website/fb-blurred.webp" alt="Old Facebook news feed with names and faces blurred">
   </div>
   <figcaption>Kylie's Home-Dog Page, Nick.com and Facebook. You could tell them apart from across the room.</figcaption>
 </figure>
@@ -33,7 +33,7 @@
 <p>And it was <strong>slow</strong>. Really, painfully slow.</p>
 <p>I still remember waiting for Flash games to load, and putting my mouse cursor over the loading bar to check if it was actually moving.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/same-website/loading.png" alt="An old-style loading window with a mouse cursor resting on a partly filled progress bar">
+  <img src="https://www.ashmod.dev/content/blog/same-website/loading.png" alt="An old-style loading window with a mouse cursor resting on a partly filled progress bar">
   <figcaption>2000s loading troubleshooting</figcaption>
 </figure>
 
@@ -43,10 +43,10 @@
 <h2>Now I&#39;ve seen them all</h2>
 <p>These days I always know what&#39;s about to show up.</p>
 <p>This is Dropbox in 2013:</p>
-<p><img src="/content/blog/same-website/dropbox-2013.webp" alt="Dropbox homepage in 2013 with a hand-drawn laptop, tablet and phone next to the words Your stuff, anywhere"></p>
+<p><img src="https://www.ashmod.dev/content/blog/same-website/dropbox-2013.webp" alt="Dropbox homepage in 2013 with a hand-drawn laptop, tablet and phone next to the words Your stuff, anywhere"></p>
 <p>Look at that artwork. That beautiful, human made, perfect artwork.</p>
 <p>And this is Dropbox now:</p>
-<p><img src="/content/blog/same-website/dropbox-now.webp" alt="Dropbox homepage in 2026 with a large centered headline over a blurry blue gradient"></p>
+<p><img src="https://www.ashmod.dev/content/blog/same-website/dropbox-now.webp" alt="Dropbox homepage in 2026 with a large centered headline over a blurry blue gradient"></p>
 <p>It&#39;s fine. It really is. But change the words and it could be a bank. Or an email service. Or a VPN.</p>
 <p>You know this page. There&#39;s a little pill at the top with usually useless text, then a huge headline, a blurry gradient behind it and a big button in the middle. Oh, and of course we have to say &quot;AI&quot; somewhere.</p>
 <h2>So who did this?</h2>
@@ -55,8 +55,8 @@
 <p>I asked two different AI models to &quot;make me a modern landing page for a coffee shop&quot;. No prior prompts, a fresh chat with that one request. Take a look at the results:</p>
 <figure class="image-with-caption">
   <div class="image-pair">
-    <img src="/content/blog/same-website/coffee1.webp" alt="AI-generated landing page for a coffee shop called brew & bloom, with a cream background and a serif headline ending in orange italics">
-    <img src="/content/blog/same-website/coffee2.webp" alt="AI-generated landing page for a coffee shop called Onda, with a cream background and a serif headline with one word in orange italics">
+    <img src="https://www.ashmod.dev/content/blog/same-website/coffee1.webp" alt="AI-generated landing page for a coffee shop called brew & bloom, with a cream background and a serif headline ending in orange italics">
+    <img src="https://www.ashmod.dev/content/blog/same-website/coffee2.webp" alt="AI-generated landing page for a coffee shop called Onda, with a cream background and a serif headline with one word in orange italics">
   </div>
   <figcaption>Two different models. Same coffee shop, apparently.</figcaption>
 </figure>
@@ -66,26 +66,7 @@
 <p>Every now and then I&#39;d land on a website that woke up my inner child and took me back to the perfect days of the ugly web.</p>
 <p>But calling them hidden gems would be an understatement. They&#39;re buried somewhere deep, deep under Mt. Vibe.</p>
 <figure class="image-with-caption">
-  <svg class="themed-chart" viewBox="0 0 720 420" role="img" aria-label="Line chart of Show HN posts per month from 2013 to 2026, staying around 900 until 2022, then climbing to a peak of 6,217 in February 2026">
-    <line class="chart-axis" x1="80" x2="704" y1="376.0" y2="376.0" stroke="#1a1a1a"/>
-    <text class="chart-muted" x="70" y="382.0" text-anchor="end">0</text>
-    <line class="chart-grid" x1="80" x2="704" y1="267.7" y2="267.7" stroke="#cccccc"/>
-    <text class="chart-muted" x="70" y="273.7" text-anchor="end">2,000</text>
-    <line class="chart-grid" x1="80" x2="704" y1="159.4" y2="159.4" stroke="#cccccc"/>
-    <text class="chart-muted" x="70" y="165.4" text-anchor="end">4,000</text>
-    <line class="chart-grid" x1="80" x2="704" y1="51.1" y2="51.1" stroke="#cccccc"/>
-    <text class="chart-muted" x="70" y="57.1" text-anchor="end">6,000</text>
-    <text class="chart-muted" x="125.1" y="408" text-anchor="middle">2014</text>
-    <text class="chart-muted" x="260.4" y="408" text-anchor="middle">2017</text>
-    <text class="chart-muted" x="395.8" y="408" text-anchor="middle">2020</text>
-    <text class="chart-muted" x="531.1" y="408" text-anchor="middle">2023</text>
-    <text class="chart-muted" x="666.4" y="408" text-anchor="middle">2026</text>
-    <line class="chart-marker" x1="527.3" x2="527.3" y1="24" y2="376.0" stroke="#666666" stroke-dasharray="5 5"/>
-    <text class="chart-label" x="517.3" y="83.6" text-anchor="end">ChatGPT launches</text>
-    <polyline class="chart-line" fill="none" stroke="#ff4500" stroke-width="3" points="80.0,344.2 83.8,342.7 87.5,336.7 91.3,344.2 95.0,341.0 98.8,347.8 102.6,346.3 106.3,346.6 110.1,350.8 113.8,340.7 117.6,337.2 121.3,345.3 125.1,343.6 128.9,342.3 132.6,341.4 136.4,344.8 140.1,343.4 143.9,345.9 147.7,314.7 151.4,322.9 155.2,331.8 158.9,326.2 162.7,330.8 166.5,332.9 170.2,329.4 174.0,330.5 177.7,325.5 181.5,329.1 185.3,325.8 189.0,328.0 192.8,323.8 196.5,329.4 200.3,332.8 204.0,328.9 207.8,335.9 211.6,334.1 215.3,327.7 219.1,328.8 222.8,327.5 226.6,335.0 230.4,338.6 234.1,336.5 237.9,334.4 241.6,330.6 245.4,333.7 249.2,330.0 252.9,323.5 256.7,324.6 260.4,321.8 264.2,325.3 268.0,322.4 271.7,331.2 275.5,328.2 279.2,326.3 283.0,325.5 286.7,328.8 290.5,325.9 294.3,327.3 298.0,328.6 301.8,336.5 305.5,331.6 309.3,333.8 313.1,328.6 316.8,329.9 320.6,327.0 324.3,328.9 328.1,328.5 331.9,328.7 335.6,329.8 339.4,324.3 343.1,333.0 346.9,335.9 350.7,328.0 354.4,328.7 358.2,328.7 361.9,326.8 365.7,324.5 369.4,332.8 373.2,334.2 377.0,324.1 380.7,323.0 384.5,323.0 388.2,328.2 392.0,329.4 395.8,311.3 399.5,320.9 403.3,299.0 407.0,287.2 410.8,285.8 414.6,302.7 418.3,302.7 422.1,312.2 425.8,316.2 429.6,312.5 433.3,317.0 437.1,316.5 440.9,319.5 444.6,324.2 448.4,318.7 452.1,326.2 455.9,331.4 459.7,336.9 463.4,336.2 467.2,336.8 470.9,336.9 474.7,338.4 478.5,336.8 482.2,335.5 486.0,328.4 489.7,330.3 493.5,328.5 497.3,334.6 501.0,331.8 504.8,334.6 508.5,332.2 512.3,330.8 516.0,330.7 519.8,332.5 523.6,324.6 527.3,326.7 531.1,322.2 534.8,320.9 538.6,301.8 542.4,309.8 546.1,308.1 549.9,314.0 553.6,313.9 557.4,314.9 561.2,314.5 564.9,305.9 568.7,305.6 572.4,318.2 576.2,304.9 580.0,311.2 583.7,309.8 587.5,297.7 591.2,289.1 595.0,298.9 598.7,290.2 602.5,289.9 606.3,293.1 610.0,291.4 613.8,293.5 617.5,288.4 621.3,282.6 625.1,282.6 628.8,259.5 632.6,255.0 636.3,250.1 640.1,252.2 643.9,237.1 647.6,239.6 651.4,256.5 655.1,246.4 658.9,234.4 662.7,185.4 666.4,118.5 670.2,39.3 673.9,81.7 677.7,190.2 681.4,233.0 685.2,187.9 689.0,148.8 692.7,174.9 696.5,173.7 700.2,145.3 704.0,134.7"/>
-    <circle class="chart-dot" cx="670.2" cy="39.3" r="5" fill="#ff4500"/>
-    <text class="chart-label" x="658.2" y="45.3" text-anchor="end">6,217</text>
-  </svg>
+  <img src="https://www.ashmod.dev/content/blog/same-website/show-hn.png" alt="Line chart of Show HN posts per month from 2013 to 2026, staying around 900 until 2022, then climbing to a peak of 6,217 in February 2026">
   <figcaption>"Show HN" posts per month: people on Hacker News showing off things they made. Counted from <a href="https://hn.algolia.com/">HN Search</a>, January 2013 to November 2026.</figcaption>
 </figure>
 
@@ -110,7 +91,7 @@
 <h2>What is Slopsquatting?</h2>
 <p>Slopsquatting is considered an evolution of the famous <a href="https://en.wikipedia.org/wiki/Typosquatting">typosquatting</a> attack. If you&#39;re not familiar with typosquatting, it&#39;s basically a classic form of malicious tampering, where an attacker relies on typos made in seemingly legitimate domains or URLs.</p>
 <p>A good example of typosquatting is the famous &quot;rnicrosoft.com&quot; domains/emails. Because this page is written in a monospace font, you can clearly tell where the typo is - but this was a serious issue at some point.</p>
-<img src="/content/blog/slopsquatting/msftsec.png" alt="Microsoft Threat Intelligence tweet on typosquatting" class="no-border">  
+<img src="https://www.ashmod.dev/content/blog/slopsquatting/msftsec.png" alt="Microsoft Threat Intelligence tweet on typosquatting" class="no-border">  
 
 <p>Typosquatting was never <em>that</em> serious, at least not as serious as some other attacks and exploits, because of the fact it could be relatively easily spotted and mitigated. </p>
 <p>Slopsquatting, however, is a more serious problem. A problem that can only exist in the agentic &quot;vibe-coding&quot; age.</p>
@@ -120,14 +101,14 @@
 <p>This boils down to the nature of those AI agents - the one that most people tend to forget. These Language Models are as good as the data they are trained on, and with their probabilistic nature, those types of hallucinations are actually more predictable than you&#39;d imagine!</p>
 <p>Large Language Models (LLMs), the things powering that agent you&#39;re running, are statistical models - meaning that they&#39;re just really good at making <strong>predictions</strong>, they do not really have any sort of &quot;coherent&quot; reasoning or thinking like we humans do. They don&#39;t have concrete knowledge, they&#39;re just always predicting whatever they &quot;think&quot; would fit best in the sentence they are spitting out.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/slopsquatting/machine_learning.png" alt="XKCD ML Comic">
+  <img src="https://www.ashmod.dev/content/blog/slopsquatting/machine_learning.png" alt="XKCD ML Comic">
   <figcaption>the thing that's taking over people's jobs</figcaption>
 </figure>
 
 <h2>The (sortof) good news</h2>
 <p>The authors of the <a href="https://documents.trendmicro.com/assets/white_papers/techbrief-slopsquatting.pdf">paper</a> on slopsquatting thankfully took the time to test this theoretical threat on real code. </p>
 <p>They found out that mostly the ones that did hallucinate were mostly non-Frontier models. So if you&#39;re using a decent model, you are <em>probably</em> safe. This does <strong>not</strong> mean you should turn a blind eye to this. Hackers are always getting creative.</p>
-<img src="/content/blog/slopsquatting/hallucinations.png" alt="Package Hallucinations by model visualized" class="no-border">  
+<img src="https://www.ashmod.dev/content/blog/slopsquatting/hallucinations.png" alt="Package Hallucinations by model visualized" class="no-border">  
 
 <p>The paper also mentions that Coding Agents are less susceptible to this (by about 50%), but do not eliminate the threat completely either. For example, they could reproduce this on Cursor AI.</p>
 <h2>How to be safe</h2>
@@ -168,7 +149,7 @@ I started my GitHub journey with open sourcing several personal projects and exp
 <p>Contributing to OSS was never about pushing code, it&#39;s about <strong>solving problems</strong>. It&#39;s about finding something wrong with a piece of software you use and love and helping improve it for everyone else.</p>
 <p>The rise of agentic tools that make abusing this very easy is deforming the whole ecosystem into something really ugly.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/open-source/ghostty.png" alt="Ghostty maintainer AI comment">
+  <img src="https://www.ashmod.dev/content/blog/open-source/ghostty.png" alt="Ghostty maintainer AI comment">
   <figcaption>Mitchell, founder and maintainer of <b>Ghostty</b> on the increased slop contributions</figcaption>
 </figure>
 
@@ -179,7 +160,7 @@ I started my GitHub journey with open sourcing several personal projects and exp
 <p>One might argue. But the truth is, more often than not, they are creating more problems than they solve.</p>
 <p>You can&#39;t solve a problem without knowing the tools to do it. Trying to do that is like having a carpenter&#39;s 10 year old son fix your gaming chair. They have a carpenter&#39;s toolbox but they have no field experience, no familiarity with the toolbox and most importantly, little to no context of the problem at hand.</p>
 <p>The gesture is great, of course it&#39;s nice trying to solve issues, and the truth is it&#39;s perfectly okay to use AI to help you with that. But you need to know what you&#39;re doing, you are not helping anyone when you&#39;re fixing a problem that you have zero understanding of.</p>
-<img src="/content/blog/open-source/sully.png" alt="Sully the Seal" class="no-border">  
+<img src="https://www.ashmod.dev/content/blog/open-source/sully.png" alt="Sully the Seal" class="no-border">  
 
 <p>Sully uses AI to fix issues, but Sully does not review the code the AI writes. In fact, Sully doesn&#39;t even try to compile it. Sully pushes the code and does not follow up on maintainer reviews or show interest in actually solving problems.</p>
 <p>Never be like Sully.</p>
@@ -220,7 +201,7 @@ Is that a snake or a stick?
 Friend or threat?</p>
 <p>Hesitation was expensive.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/brain/fraser.png" alt="Fraser Spiral Illusion">
+  <img src="https://www.ashmod.dev/content/blog/brain/fraser.png" alt="Fraser Spiral Illusion">
   <figcaption><b>The Fraser Spiral Illusion:</b> At first glance, you'd think this is an image of a spiral pattern, but that's not the case. The brain sees incomplete data and automatically predicts a pattern that isn't there. True image is a series of concentric circles.</figcaption>
 </figure>
 
@@ -231,15 +212,7 @@ No sound.
 No real body movement.</p>
 <p>And yet... you see. You hear. You feel fear, joy, embarrassment. You talk to people who aren’t there. It all feels <em>real</em>.</p>
 <p>Apparently, our brains don&#39;t need the outside world to create a convincing one. It&#39;s all about patterns..</p>
-  <div
-    class="themed-svg"
-    role="img"
-    aria-label="Dreams visual"
-    style="
-      --themed-svg-url: url('/content/blog/brain/dreams.svg');
-      --themed-svg-aspect: 2816.07 / 732.97;
-    "
-  ></div>
+  <img src="https://www.ashmod.dev/content/blog/brain/dreams.png" alt="Dreams visual">
 
 <p>Dreams are what happens when our brain goes offline from reality and keeps doing what it does best: predictions, storytelling, and emotion.</p>
 <p>Walking life is the same thing, just with live data plugged in.</p>
@@ -253,15 +226,7 @@ This is a pivotal point for the way brains are wired, from our early age. But th
 <h2>You think you&#39;re in control. You&#39;re mostly not.</h2>
 <p>&quot;Decision-making&quot; is hoax. A lot of decisions start before you&#39;re consciously aware of them. Your brain commits, then your conscious mind shows up to explain why it &quot;chose&quot; that option.</p>
 <p>One of my favorite manifestations of this is the fact that if you&#39;re deciding between two things, and toss a coin, you&#39;ll actually make your decision before the coin lands. The coin flip is merely a spur.</p>
-  <div
-    class="themed-svg"
-    role="img"
-    aria-label="Coin toss visual"
-    style="
-      --themed-svg-url: url('/content/blog/brain/toss.svg');
-      --themed-svg-aspect: 1981.12 / 802.93;
-    "
-  ></div>
+  <img src="https://www.ashmod.dev/content/blog/brain/toss.png" alt="Coin toss visual">
 
 <p>Many such cases;
 You feel hungry <em>after</em> your body decides it needs food.
@@ -318,7 +283,7 @@ If you&#39;re not familiar with WSL, that&#39;s <a href="https://learn.microsoft
 So the first problem was, the machine initially reported an error that it couldn&#39;t upgrade due to missing virtualization dependencies, which makes no sense because I double checked the enabled features and all was good. </p>
 <p>I decided to turn the Microsoft Virtualization Platform feature off, reboot (it&#39;s required), then turn it back on, reboot again, and sure enough, it worked. What the hell Microsoft.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/windows-hyperv/roy.gif" alt="Roy from The IT Crowd: Have you tried turning it on and off again?">
+  <img src="https://www.ashmod.dev/content/blog/windows-hyperv/roy.gif" alt="Roy from The IT Crowd: Have you tried turning it on and off again?">
   <figcaption>Roy from "The IT Crowd" was onto something.</figcaption>
 </figure>
 
@@ -328,7 +293,7 @@ So the first problem was, the machine initially reported an error that it couldn
 <h2>Windows is a pain</h2>
 <p>The fact that there is no way to actually disable VBS (Virtualization-Based Security) still makes no sense to me. Even though there are settings to disable it, they effectively do nothing at all!</p>
 <p>I&#39;ve updated settings, policies, and even changed (and created) registry entries. Nothing worked.</p>
-<p><img src="/content/blog/windows-hyperv/wisdom.png" alt="XKCD-612: Wisdom Of the Ancients"></p>
+<p><img src="https://www.ashmod.dev/content/blog/windows-hyperv/wisdom.png" alt="XKCD-612: Wisdom Of the Ancients"></p>
 <h2>The Script</h2>
 <p>I knew the workaround was to toggle the Windows hypervisor off entirely,</p>
 <pre><code class="language-bash">bcdedit /set hypervisorlaunchtype off
@@ -434,20 +399,20 @@ goto :SET_HYPERV_OFF
         <description><![CDATA[Exploring how good design is recognized, and favored by human eyes.]]></description>
         <content:encoded><![CDATA[<p>Have you ever wondered why most companies do a rebrand every few years, out of the blue, completely unprompted? The design team certainly does not just wake up someday and go, &quot;yeah we should just redesign our identity.&quot;</p>
 <p>There must be a reason to it, because humans by nature don&#39;t like change. Unless it&#39;s good.</p>
-<p><img src="/content/blog/good-design/chrome.png" alt="Evolution of Google Chrome logos from 2008 skeuomorphic design to modern flat version"></p>
+<p><img src="https://www.ashmod.dev/content/blog/good-design/chrome.png" alt="Evolution of Google Chrome logos from 2008 skeuomorphic design to modern flat version"></p>
 <h2>Why we usually agree on Good Design</h2>
 <p>Good design is simple. It&#39;s elegant, and most importantly, it&#39;s relevant. Take a look at Chrome&#39;s early design and what we have now. It&#39;s a drastic change in the span of a decade. But if we were living in a timeline where Chrome&#39;s logo stayed at its 2008 variant, people will not be happy.</p>
 <p>The old Chrome logo was bold, shiny, full of 3D effects and metallic glow that screamed &quot;cutting-edge tech&quot; in the era of skeuomorphism. But as design trends shifted toward simpler, minimalist interfaces (think Material Design), that glossy look starts to feel dated. This is why most apps, companies and even plain designs shift to those trends. Because you usually don&#39;t want to be the odd one out.</p>
 <p>We accept (and even celebrate) those changes because good design evolves with us. It mirrors cultural shifts, technological advancements, and our changing tastes.</p>
 <p>Or, in more american terms:
-<img src="/content/blog/good-design/burger.png" alt="Burger King logo before and after 2021 retro rebrand"></p>
+<img src="https://www.ashmod.dev/content/blog/good-design/burger.png" alt="Burger King logo before and after 2021 retro rebrand"></p>
 <h2>Judging covers</h2>
 <p>The phrase &quot;don&#39;t judge a book by its cover&quot; is great advice. Until it isn&#39;t.
 Our brains are wired for quick visual judgements, and that&#39;s okay, because usually our brains are right. Humans form first impressions in milliseconds. In a world full of choices, we rely on heuristics to decide what&#39;s actually worth our attention. Color, symmetry, simplicity, and relevance. Good design just taps into this by feeling intuitive and easy on the eyes.</p>
 <p>Bad design on the other hand creates friction. Cluttered layouts, mismatched fonts, or outdated styles make us subconsciously think, &quot;This feels cheap.&quot; Even if it really isn&#39;t. </p>
 <p>That&#39;s why a beautifully typeset, (literal) book cover makes us assume the story inside is worth reading.</p>
 <figure class="image-with-caption">
-  <img src="/content/blog/good-design/books.png" alt="Examples of elegant book covers that influence reader perceptions">
+  <img src="https://www.ashmod.dev/content/blog/good-design/books.png" alt="Examples of elegant book covers that influence reader perceptions">
   <figcaption>Books I'm judging entirely by cover design and sentenced to my 'maybe later' pile.</figcaption>
 </figure>
 
@@ -455,7 +420,7 @@ Our brains are wired for quick visual judgements, and that&#39;s okay, because u
 <p>Whatever you&#39;re doing in life, you most certainly make design choices everyday. If you&#39;re a writer, fonts, spacing and page design matters. If you&#39;re a developer, clean code matters, UI matters, those promote good Developer Experience, <em>and</em> User Experience. And if you&#39;re the guy behind IKEA, whatever you&#39;re doing is probably good.</p>
 <p>The point: design isn&#39;t a separate skill; it&#39;s how we organize intention. And it&#39;s easier to start than you think. Put your thoughts on screen (or paper, or canvas), iterate, and refine. But most importantly, ask yourself: How does it look to <em>you</em>? If you like it, good chance is, everyone else will.</p>
 <p>We judge covers because good design isn&#39;t superficial - it&#39;s a shortcut to trust, efficiency, and pleasure. Whether logos, books, UIs, or code, clean symmetry wins because our brains are built to love it.</p>
-<p><img src="/content/blog/good-design/twitter.png" alt="Twitter bird logo overlaid with golden ratio geometry"></p>
+<p><img src="https://www.ashmod.dev/content/blog/good-design/twitter.png" alt="Twitter bird logo overlaid with golden ratio geometry"></p>
 ]]></content:encoded>
         <category>design</category>
         <category>thoughts</category>
@@ -480,7 +445,7 @@ I believe it&#39;s neither.</p>
 <p>However, AI has grown in availability and usability at an unprecedented rate. ChatGPT was officially released in late 2022; I&#39;m writing this in late 2025. In just three years, it jumped from a conversational bot to a full-fledged multimodal agentic system capable of complex execution.</p>
 <p>This rate of growth is unusual, to say the least. Mobile phones and internet took their sweet time to reach that &quot;mainstream&quot; status. AI is already there. It has been there for a while, and that, while seemingly exciting, is also terrifying.</p>
 <h2>The elephant in the room</h2>
-<p><img src="/content/blog/ai/elephant.png" alt="The elephant in the room">
+<p><img src="https://www.ashmod.dev/content/blog/ai/elephant.png" alt="The elephant in the room">
 AI is here to stay. It&#39;s not going away, and it&#39;s not a bubble. It&#39;s the next big thing.
 And this is, in layman&#39;s terms, really bad.</p>
 <p>To understand why this is bad, let&#39;s take a look at the impact of each previous big thing, and yes, order matters.</p>
@@ -496,7 +461,7 @@ And this is, in layman&#39;s terms, really bad.</p>
 <p>Your brain is the most powerful system to ever exist. It&#39;s the definition of general intelligence. It&#39;s what any AI is trying to mimic. But it simply can&#39;t. Not yet, and likely never. </p>
 <p>They&#39;re called &quot;co-pilots&quot; for a reason. We shouldn&#39;t let them replace education, critical thinking, and creativity. Because if we do, we&#39;ll be effectively devolving as humans. </p>
 <p>One of my all time favorite quotes that pretty much sums all this up is author <a href="https://x.com/AuthorJMac">@AuthorJMac</a>&#39;s tweet:</p>
-<p><img src="/content/blog/ai/jmactweet.png" alt="Tweet by Author J Mac on AI"></p>
+<p><img src="https://www.ashmod.dev/content/blog/ai/jmactweet.png" alt="Tweet by Author J Mac on AI"></p>
 ]]></content:encoded>
         <category>ai</category>
         <category>thoughts</category>

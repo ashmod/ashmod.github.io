@@ -52,6 +52,7 @@ Apparently, our brains don't need the outside world to create a convincing one. 
     class="themed-svg"
     role="img"
     aria-label="Dreams visual"
+    data-feed-image="/content/blog/brain/dreams.png"
     style="
       --themed-svg-url: url('/content/blog/brain/dreams.svg');
       --themed-svg-aspect: 2816.07 / 732.97;
@@ -84,6 +85,7 @@ One of my favorite manifestations of this is the fact that if you're deciding be
     class="themed-svg"
     role="img"
     aria-label="Coin toss visual"
+    data-feed-image="/content/blog/brain/toss.png"
     style="
       --themed-svg-url: url('/content/blog/brain/toss.svg');
       --themed-svg-aspect: 1981.12 / 802.93;
