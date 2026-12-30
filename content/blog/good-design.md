@@ -1,5 +1,6 @@
 ---
 title: Why we judge books by their covers
+accent: covers
 date: 2025-12-25
 description: Exploring how good design is recognized, and favored by human eyes.
 tags: [design, thoughts]

@@ -3,6 +3,7 @@ const path = require("path");
 const { execFileSync } = require("child_process");
 const matter = require("gray-matter");
 const { marked } = require("marked");
+const { renderCard, renderPng } = require("./images");
 
 const CONFIG = {
     contentDir: path.join(__dirname, "../content"),
@@ -408,6 +409,23 @@ function generateBlogListHtml(posts) {
     return html;
 }
 
+const FEED_IMAGE =
+    /<(svg|div)\b(?=[^>]*\sdata-feed-image="([^"]+)")(?=[^>]*\saria-label="([^"]+)")[\s\S]*?<\/\1>/g;
+
+async function writeFeedImages(html) {
+    for (const [element, , imagePath] of html.matchAll(FEED_IMAGE)) {
+        const [, svgPath] = element.match(/url\('([^']+)'\)/) ?? [];
+        const svg = svgPath
+            ? await fs.readFile(path.join(CONFIG.publicDir, svgPath), "utf-8")
+            : element.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"');
+
+        await fs.outputFile(
+            path.join(CONFIG.publicDir, imagePath),
+            renderPng(svg, { width: 1440, background: "#fff" }),
+        );
+    }
+}
+
 /**
  * Feed readers drop the site's stylesheet, often strip inline SVG, and may not
  * resolve relative URLs.
@@ -415,10 +433,7 @@ function generateBlogListHtml(posts) {
 function generateFeedHtml(post) {
     const html = marked
         .parse(post.content || "")
-        .replace(
-            /<(svg|div)\b(?=[^>]*\sdata-feed-image="([^"]+)")(?=[^>]*\saria-label="([^"]+)")[\s\S]*?<\/\1>/g,
-            '<img src="$2" alt="$3">',
-        )
+        .replace(FEED_IMAGE, '<img src="$2" alt="$3">')
         .replace(/(\s(?:src|href)=")\/(?!\/)/g, `$1${CONFIG.domain}/`);
 
     if (/<svg\b|class="themed-svg"/.test(html)) {
@@ -453,6 +468,7 @@ function generateRssXml(posts) {
         <guid isPermaLink="true">${escapeXml(postUrl)}</guid>
         <pubDate>${escapeXml(pubDate)}</pubDate>
         <description>${description}</description>
+        <media:thumbnail url="${escapeXml(assetUrl(post.image))}" />
         <content:encoded>${contentHtml}</content:encoded>
         ${categories.map((t) => `<category>${escapeXml(t)}</category>`).join("\n        ")}
     </item>`;
@@ -462,7 +478,8 @@ function generateRssXml(posts) {
     return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
     xmlns:atom="http://www.w3.org/2005/Atom"
-    xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:media="http://search.yahoo.com/mrss/">
     <channel>
         <title>${escapeXml(siteTitle)}</title>
         <link>${escapeXml(blogUrl)}</link>
@@ -497,11 +514,15 @@ async function build() {
     for (const file of blogFiles) {
         const raw = await fs.readFile(file, "utf-8");
         const { data, content } = matter(raw);
-        posts.push({
-            ...data,
-            content,
-            slug: path.basename(file, ".md"),
-        });
+        const slug = path.basename(file, ".md");
+        const cardPath = `blog/${slug}/card.png`;
+        if (!data.image) {
+            await fs.outputFile(
+                path.join(CONFIG.publicDir, cardPath),
+                renderCard({ ...data, siteTitle: CONFIG.siteTitle }),
+            );
+        }
+        posts.push({ ...data, image: data.image || cardPath, content, slug });
     }
     posts.sort((a, b) => new Date(b.date) - new Date(a.date));
 
@@ -539,13 +560,14 @@ async function build() {
         const nextPost = i < posts.length - 1 ? posts[i + 1] : null;
 
         const htmlContent = marked.parse(post.content);
+        await writeFeedImages(htmlContent);
         let template = templates.default;
 
         // relative root for Blog Posts (they are in /blog/slug/, so root is ../..)
         const rootPath = "../..";
 
         const canonicalUrl = siteUrl(`blog/${post.slug}`);
-        const ogImage = assetUrl(post.image || CONFIG.defaultOgImage);
+        const ogImage = assetUrl(post.image);
         const published = formatDate(post.date);
         const modified = formatDate(post.updated || post.date);
         const headExtra = [

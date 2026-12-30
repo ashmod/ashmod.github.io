@@ -1,5 +1,6 @@
 ---
 title: State of Open Source - Q1 2026
+accent: Open Source
 date: 2026-02-06
 description: S.O.S
 tags: [github, open-source, ai, community]

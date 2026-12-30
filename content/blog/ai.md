@@ -1,5 +1,6 @@
 ---
 title: Let's talk about AI
+accent: AI
 date: 2025-12-22
 description: Addressing the elephant in the room.
 tags: [ai, thoughts, history]

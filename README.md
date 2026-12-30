@@ -36,7 +36,7 @@ Personal portfolio and blog built with a custom Static Site Generator.
 2. Install dependencies:
    ```bash
    npm install
-   # Installs: fs-extra, gray-matter, marked
+   # Installs: @resvg/resvg-js, fs-extra, gray-matter, marked
    ```
 
 ## Usage
@@ -63,6 +63,7 @@ Create `content/blog/my-post.md`:
 ```markdown
 ---
 title: "My Post Title"
+accent: "Post"
 date: "2025-01-01"
 description: "A short summary."
 tags: ["tech", "life"]
@@ -70,6 +71,10 @@ layout: post
 ---
 Your content here...
 ```
+
+The build renders a share card from the title to `blog/my-post/card.png`. `accent` is optional and picks the part of the title to color. Set `image` to use your own picture instead.
+
+An inline or themed SVG needs `aria-label` and `data-feed-image="/content/blog/my-post/name.png"`. The build renders that PNG for the RSS feed.
 
 #### Work/Projects
 Create `content/projects/my-project.md`:
@@ -92,13 +97,14 @@ Categories: `TOOL`, `WEB`, `GAME`, `ACADEMIC`, `MISC`, or `OPEN SOURCE` (via `op
 
 ```
 .
-├── assets/             # Static assets (images, CSS, JS)
+├── assets/             # Static assets (images, fonts, CSS, JS)
 ├── content/            # Source content (Markdown)
 │   ├── blog/           # Blog posts
 │   ├── pages/          # Static pages
 │   └── projects/       # Work/project entries
 ├── scripts/            # Build scripts
-│   └── baker.js        # Static Site Generator
+│   ├── baker.js        # Static Site Generator
+│   └── images.js       # Share card and feed image rendering
 ├── templates/          # HTML templates
 ├── .gitignore
 ├── package.json

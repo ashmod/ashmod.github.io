@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
     xmlns:atom="http://www.w3.org/2005/Atom"
-    xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:media="http://search.yahoo.com/mrss/">
     <channel>
         <title>ashmod.dev</title>
         <link>https://www.ashmod.dev/blog/</link>
@@ -16,6 +17,7 @@
         <guid isPermaLink="true">https://www.ashmod.dev/blog/same-website/</guid>
         <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[Three rounded cards and a purple gradient walk into a browser.]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/same-website/card.png" />
         <content:encoded><![CDATA[<p>I still remember the days when I&#39;d sit at the family computer for hours, just playing around and admiring stuff people had poured their hearts into. Back then a website was exactly what they promised: a site on the web. You went there, looked around, and then went to the next one. It was like travelling, digitally. And it felt magical.</p>
 <p>A glimpse of the past, and how good we had it back then:</p>
 <figure class="image-with-caption">
@@ -87,6 +89,7 @@
         <guid isPermaLink="true">https://www.ashmod.dev/blog/slopsquatting/</guid>
         <pubDate>Sat, 28 Mar 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[New challenges in the agentic era]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/slopsquatting/card.png" />
         <content:encoded><![CDATA[<p>I&#39;ve yapped about AI a <a href="https://www.ashmod.dev/blog/ai/">couple</a> <a href="https://www.ashmod.dev/blog/open-source/">times</a> already, and it&#39;s pretty evident I was <em>against</em> having AI take the wheel. This time, however, it&#39;s a different kind of yap. The kind that is more concerning and more overlooked by many. The kind that if you were blindly giving in to AI, it should help open your eyes just a little.</p>
 <h2>What is Slopsquatting?</h2>
 <p>Slopsquatting is considered an evolution of the famous <a href="https://en.wikipedia.org/wiki/Typosquatting">typosquatting</a> attack. If you&#39;re not familiar with typosquatting, it&#39;s basically a classic form of malicious tampering, where an attacker relies on typos made in seemingly legitimate domains or URLs.</p>
@@ -130,6 +133,7 @@
         <guid isPermaLink="true">https://www.ashmod.dev/blog/open-source/</guid>
         <pubDate>Fri, 06 Feb 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[S.O.S]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/open-source/card.png" />
         <content:encoded><![CDATA[<p>First off, it&#39;s worth noting this post is only up-to-date as of the time of writing. If you&#39;re reading this at some time in the future, or if you&#39;re a time traveler from the past, or an AI model post singularity, you should know that a lot of the info here is very likely outdated.</p>
 <h2>Introduction</h2>
 <p>If you know me, you probably know I&#39;m all in on open source. I&#39;ve been on GitHub for around 4 years now.
@@ -185,6 +189,7 @@ I&#39;m also grateful to those who got me into the open source landscape in the 
         <guid isPermaLink="true">https://www.ashmod.dev/blog/brain/</guid>
         <pubDate>Sat, 31 Jan 2026 00:00:00 GMT</pubDate>
         <description><![CDATA[You’re living in a brain-made simulation.]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/brain/card.png" />
         <content:encoded><![CDATA[<p>You believe you&#39;re seeing reality. Making rational decisions. Controlling your life. But the fact is, your brain is <em>constantly</em> lying to you. And that&#39;s a good thing.</p>
 <h2>Your &quot;Reality&quot; is a guessing game</h2>
 <p>Your brain doesn’t work like a camera.</p>
@@ -267,6 +272,7 @@ You’re running a very clever, very old system.</p>
         <guid isPermaLink="true">https://www.ashmod.dev/blog/windows-hyperv/</guid>
         <pubDate>Mon, 29 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Scripting a workaround for the Windows virtualization conflict.]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/windows-hyperv/card.png" />
         <content:encoded><![CDATA[<h2>The Calm before the Storm</h2>
 <p>It all started on a Sunday afternoon when I, for God knows why, decided to free up space from my Windows C drive.</p>
 <p>A bit of needed context first:
@@ -397,6 +403,7 @@ goto :SET_HYPERV_OFF
         <guid isPermaLink="true">https://www.ashmod.dev/blog/good-design/</guid>
         <pubDate>Thu, 25 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Exploring how good design is recognized, and favored by human eyes.]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/good-design/card.png" />
         <content:encoded><![CDATA[<p>Have you ever wondered why most companies do a rebrand every few years, out of the blue, completely unprompted? The design team certainly does not just wake up someday and go, &quot;yeah we should just redesign our identity.&quot;</p>
 <p>There must be a reason to it, because humans by nature don&#39;t like change. Unless it&#39;s good.</p>
 <p><img src="https://www.ashmod.dev/content/blog/good-design/chrome.png" alt="Evolution of Google Chrome logos from 2008 skeuomorphic design to modern flat version"></p>
@@ -431,6 +438,7 @@ Our brains are wired for quick visual judgements, and that&#39;s okay, because u
         <guid isPermaLink="true">https://www.ashmod.dev/blog/ai/</guid>
         <pubDate>Mon, 22 Dec 2025 00:00:00 GMT</pubDate>
         <description><![CDATA[Addressing the elephant in the room.]]></description>
+        <media:thumbnail url="https://www.ashmod.dev/blog/ai/card.png" />
         <content:encoded><![CDATA[<p>Artificial Intelligence is the defining topic of our current moment. Some believe it&#39;s a &quot;bubble,&quot; while others think it’s a drop-in replacement for search engines.
 I believe it&#39;s neither.</p>
 <p>But I do believe it is the next &quot;big thing.&quot;</p>

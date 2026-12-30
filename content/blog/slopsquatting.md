@@ -1,5 +1,6 @@
 ---
 title: "Slopsquatting: vibe-coding too close to the sun"
+accent: "Slopsquatting:"
 date: 2026-03-28
 description: New challenges in the agentic era
 tags: [security, development, ai, thoughts]

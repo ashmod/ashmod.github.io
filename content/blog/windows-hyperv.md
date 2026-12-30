@@ -1,5 +1,6 @@
 ---
 title: Getting HyperV to coexist with VMs
+accent: HyperV
 date: 2025-12-29
 description: Scripting a workaround for the Windows virtualization conflict.
 tags: [windows, wsl, scripting, virtualization, vbs]

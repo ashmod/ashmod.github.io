@@ -1,5 +1,6 @@
 ---
 title: Your brain is lying to you. (And that's good.)
+accent: lying
 date: 2026-01-31
 description: You’re living in a brain-made simulation. 
 tags: [neuroscience, thoughts, consciousness]
